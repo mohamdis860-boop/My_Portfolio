@@ -11,9 +11,10 @@
 
 * 📱 Mobile Application Developer
 * 💻 Frontend Web Developer
-* 🎨 Interested in UI / UX design
-* ⚡ Passionate about building fast and scalable apps
+* 🎨 Interested in UI / UX Design
+* ⚡ Passionate about building fast and scalable applications
 * 🔗 Experienced in API integration and real-time applications
+* 🛒 Interested in developing modern E-Commerce websites
 * 🌱 Always learning and improving my development skills
 
 ---
@@ -46,49 +47,115 @@
 
 ### 🔗 Backend & API Integration
 
+<p>
+<img src="https://skillicons.dev/icons?i=supabase,firebase" />
+</p>
+
 * REST API Integration
 * Supabase
 * Firebase
+* PostgreSQL
 * Real-Time Applications
+
+---
+
+# 🔧 Tools & Technologies
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,androidstudio,vscode,postman,figma" />
+</p>
+
+* Git & GitHub
+* Android Studio
+* Visual Studio Code
+* Postman
+* Figma
+* Supabase Dashboard
+* API Testing & Integration
 
 ---
 
 # 💼 What I Do
 
-* Build cross-platform mobile applications
-* Create responsive web interfaces
-* Design modern UI/UX using Figma
-* Integrate APIs with mobile and web apps
-* Develop real-time applications
+* 📱 Build cross-platform mobile applications
+* 🌐 Create responsive web interfaces
+* 🛒 Develop E-Commerce websites
+* 🎨 Design modern UI/UX using Figma
+* 🔗 Integrate REST APIs with mobile and web applications
+* ⚡ Develop real-time applications
+* 🗄️ Work with Supabase, Firebase and PostgreSQL
 
 ---
 
-# 🚆 Featured Project
+# 🚀 Featured Projects
 
-### Train Booking System
+## 🚆 Train Booking System
 
 Mobile application for managing train trips and bookings.
 
-**Features**
+### Features
 
 * Search and filter trips
+* Train trip management
 * Booking management
+* Passenger management
 * Reports and analytics
 * Clean and responsive UI
 
-**Tech Used**
+### Tech Used
 
-Flutter • Supabase • PostgreSQL
+**Flutter • Supabase • PostgreSQL • REST API**
+
+---
+
+## 🛒 E-Commerce Website
+
+Responsive website for selling electronic products online.
+
+### Features
+
+* 🛍️ Product browsing
+* 🔎 Product search
+* 🛒 Shopping experience
+* 📱 Responsive design
+* 🎨 Modern user interface
+* 📦 Product management
+
+### Tech Used
+
+**HTML • CSS • JavaScript**
+
+---
+
+# 📚 Currently Learning
+
+* 🚀 Advanced Flutter Development
+* ⚡ Real-Time Applications
+* 🔗 API Integration
+* 🎨 Advanced UI/UX Design
+* 🌐 Modern Frontend Development
 
 ---
 
 # 📫 Connect With Me
 
 <p>
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://skillicons.dev/icons?i=github"/>
+<a href="https://github.com/mohamdis860-boop">
+<img src="https://skillicons.dev/icons?i=github" width="50"/>
+</a>
+
+<a href="mailto:mohamdis860@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail" width="50"/>
 </a>
 </p>
+
+### 📧 Email
+
+**[mohamdis860@gmail.com](mailto:mohamdis860@gmail.com)**
+
+### 💻 GitHub
+
+**github.com/mohamdis860-boop**
 
 ---
 
