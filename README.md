@@ -1,162 +1,207 @@
-<h1 align="center">Hi 👋, I'm Mohamed Reda</h1>
-<h3 align="center">Mobile Application & Frontend Developer</h3>
+\<h1 align="center">Hi 👋, I'm Mohamed Reda\</h1>
+\<h3 align="center">Mobile Application & Frontend Developer\</h3>
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&color=00F7FF&center=true&vCenter=true&width=650&lines=Mobile+Application+Developer;Frontend+Web+Developer;Flutter+Developer;React+Native+Developer;UI%2FUX+Enthusiast;Always+Learning+New+Technologies"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&color=00F7FF&center=true&vCenter=true&width=650&lines=Mobile+Application+Developer;Frontend+Web+Developer;Flutter+Developer;React+Native+Developer;UI%2FUX+Enthusiast;Always+Learning+New+Technologies](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=24\&duration=3000\&color=00F7FF\&center=true\&vCenter=true\&width=650\&lines=Mobile+Application+Developer;Frontend+Web+Developer;Flutter+Developer;React+Native+Developer;UI%2FUX+Enthusiast;Always+Learning+New+Technologies)"/>
+\</p>
+
+\<p align="center">
+&#x20; \<a href="[https://github.com/mohamdis860-boop](https://github.com/mohamdis860-boop)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Mohamed%20Reda-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Mohamed%20Reda-181717?style=for-the-badge\&logo=github)"/>
+&#x20; \</a>
+\</p>
 
 ---
 
 ## 🚀 About Me
 
-* 📱 Mobile Application Developer
-* 💻 Frontend Web Developer
-* 🎨 Interested in UI / UX Design
-* ⚡ Passionate about building fast and scalable applications
-* 🔗 Experienced in API integration and real-time applications
-* 🛒 Interested in developing modern E-Commerce websites
-* 🌱 Always learning and improving my development skills
+I'm a passionate Mobile Application and Frontend Developer interested in building modern, responsive, and user-friendly applications.
+
+- 📱 Mobile Application Development using Flutter and React Native.
+- 💻 Frontend Web Development using React and modern web technologies.
+- 🎨 Interested in UI/UX Design and creating clean user interfaces.
+- 🔗 Experienced in REST API integration and backend services.
+- 🗄️ Working with Supabase, Firebase, and PostgreSQL.
+- ⚡ Interested in real-time applications and scalable solutions.
+- 🌱 Always learning and improving my development skills.
 
 ---
 
-# 🛠 Tech Stack
+## 🛠 Tech Stack
 
 ### 📱 Mobile Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=flutter,react" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=flutter,dart,react](https://skillicons.dev/icons?i=flutter,dart,react)"/>
+\</p>
 
 ### 🌐 Web Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,ts](https://skillicons.dev/icons?i=html,css,js,react,ts)"/>
+\</p>
 
 ### 🎨 UI / UX Design
 
-<p>
-<img src="https://skillicons.dev/icons?i=figma" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=figma](https://skillicons.dev/icons?i=figma)"/>
+\</p>
 
 ### ⚙️ Programming Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=cpp,dart,js" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=cpp,dart,js,ts](https://skillicons.dev/icons?i=cpp,dart,js,ts)"/>
+\</p>
 
-### 🔗 Backend & API Integration
+### 🔗 Backend & Database
 
-<p>
-<img src="https://skillicons.dev/icons?i=supabase,firebase" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=supabase,firebase,postgres](https://skillicons.dev/icons?i=supabase,firebase,postgres)"/>
+\</p>
 
-* REST API Integration
-* Supabase
-* Firebase
-* PostgreSQL
-* Real-Time Applications
-
----
-
-# 🔧 Tools & Technologies
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,androidstudio,vscode,postman,figma" />
-</p>
-
-* Git & GitHub
-* Android Studio
-* Visual Studio Code
-* Postman
-* Figma
-* Supabase Dashboard
-* API Testing & Integration
+- REST API Integration
+- PostgreSQL
+- Real-Time Applications
+- Authentication & Database Management
 
 ---
 
-# 💼 What I Do
+## 🔧 Tools & Technologies
 
-* 📱 Build cross-platform mobile applications
-* 🌐 Create responsive web interfaces
-* 🛒 Develop E-Commerce websites
-* 🎨 Design modern UI/UX using Figma
-* 🔗 Integrate REST APIs with mobile and web applications
-* ⚡ Develop real-time applications
-* 🗄️ Work with Supabase, Firebase and PostgreSQL
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,androidstudio,vscode,postman,figma](https://skillicons.dev/icons?i=git,github,androidstudio,vscode,postman,figma)"/>
+\</p>
+
+- Git & GitHub
+- Android Studio
+- Visual Studio Code
+- Postman
+- Figma
+- Supabase Dashboard
+- API Testing & Integration
+
+---
+
+## 💼 What I Do
+
+- 📱 Build cross-platform mobile applications.
+- 🌐 Develop modern and responsive websites.
+- 🛒 Create E-Commerce applications.
+- 🍔 Develop restaurant ordering and reservation systems.
+- ⚽ Build interactive applications and gaming experiences.
+- 🎨 Design modern UI/UX interfaces.
+- 🔗 Integrate REST APIs with mobile and web applications.
+- 🗄️ Work with databases and backend services.
 
 ---
 
 # 🚀 Featured Projects
 
-## 🚆 Train Booking System
+### ⚽ Quiz to Glory
 
-Mobile application for managing train trips and bookings.
+**Football Trivia & Multiplayer Gaming Platform**
 
-### Features
+A football trivia game designed to challenge football fans through different question types and interactive gameplay.
 
-* Search and filter trips
-* Train trip management
-* Booking management
-* Passenger management
-* Reports and analytics
-* Clean and responsive UI
+**Key Features**
 
-### Tech Used
+- ⚽ Football Trivia Challenges.
+- 🎮 Multiple Question Types.
+- 👤 Guess the Player System.
+- 🧠 AI-Generated Questions.
+- 🌍 Multiplayer Gameplay.
+- 🏆 Game Scores and Progress Tracking.
 
-**Flutter • Supabase • PostgreSQL • REST API**
+**Technologies:** React • TypeScript • Vite • Supabase
 
----
-
-## 🛒 E-Commerce Website
-
-Responsive website for selling electronic products online.
-
-### Features
-
-* 🛍️ Product browsing
-* 🔎 Product search
-* 🛒 Shopping experience
-* 📱 Responsive design
-* 🎨 Modern user interface
-* 📦 Product management
-
-### Tech Used
-
-**HTML • CSS • JavaScript**
+🔗 [**View Repository**](YOUR_QUIZ_TO_GLORY_REPOSITORY_URL)
 
 ---
 
-# 📚 Currently Learning
+### 🍔 Bite House
 
-* 🚀 Advanced Flutter Development
-* ⚡ Real-Time Applications
-* 🔗 API Integration
-* 🎨 Advanced UI/UX Design
-* 🌐 Modern Frontend Development
+**Modern Restaurant Website & Ordering System**
 
----
+A responsive restaurant website that provides customers with an easy way to explore the menu, place orders, and reserve tables.
 
-# 📫 Connect With Me
+**Key Features**
 
-<p>
-<a href="https://github.com/mohamdis860-boop">
-<img src="https://skillicons.dev/icons?i=github" width="50"/>
-</a>
+- 🍕 Dynamic Food Menu.
+- 🛒 Online Ordering System.
+- 📅 Table Reservation System.
+- 👤 Customer Authentication.
+- 📦 Order Tracking and History.
+- 📊 Admin Dashboard.
+- 🖼️ Product and Image Management.
 
-<a href="mailto:mohamdis860@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" width="50"/>
-</a>
-</p>
+**Technologies:** React • TypeScript • Supabase
 
-### 📧 Email
-
-**[mohamdis860@gmail.com](mailto:mohamdis860@gmail.com)**
-
-### 💻 GitHub
-
-**github.com/mohamdis860-boop**
+🔗 [**View Repository**](https://github.com/mohamdis860-boop/bite-house)
 
 ---
 
-⭐ If you like my projects, consider giving them a star!
+### 🚆 Egyptian Railways
+
+**Train Booking & Management Application**
+
+A mobile application designed to simplify train booking and passenger management.
+
+**Key Features**
+
+- 🚆 Train Trip Management.
+- 🎫 Booking Management.
+- 👤 Passenger Management.
+- 💳 Stripe Payment Integration.
+- 📊 Admin Dashboard.
+- 📈 Reports and Analytics.
+
+**Technologies:** Flutter • Supabase • PostgreSQL • Stripe
+
+🔗 [**View Repository**](YOUR_TRAIN_BOOKING_REPOSITORY_URL)
+
+---
+
+### 🛒 E-Commerce Website
+
+**Online Shopping Website**
+
+A responsive E-Commerce website designed to provide a smooth online shopping experience.
+
+**Key Features**
+
+- 🛍️ Product Browsing.
+- 🔎 Product Search.
+- 🛒 Shopping Experience.
+- 📱 Responsive Design.
+- 🎨 Modern User Interface.
+- 📦 Product Management.
+
+**Technologies:** HTML • CSS • JavaScript
+
+🔗 [**View Repository**](YOUR_ECOMMERCE_REPOSITORY_URL)
+
+---
+
+## 📚 Currently Learning
+
+- 🚀 Advanced Flutter Development.
+- ⚡ Real-Time Applications.
+- 🔗 Advanced API Integration.
+- 🎨 Modern UI/UX Design.
+- 🌐 Advanced Frontend Development.
+
+---
+
+## 📫 Connect With Me
+
+\<p align="left">   \<a href="[https://github.com/mohamdis860-boop](https://github.com/mohamdis860-boop)">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="45"/>   \</a>   \<a href="mailto\:mohamdis860\@gmail.com">     \<img src="[https://skillicons.dev/icons?i=gmail](https://skillicons.dev/icons?i=gmail)" width="45"/>   \</a> \</p>
+
+📧 **Email:** [mohamdis860@gmail.com](mailto\:mohamdis860@gmail.com)
+
+💻 **GitHub:** [github.com/mohamdis860-boop](https://github.com/mohamdis860-boop)
+
+---
+
+\<p align="center">
+&#x20; ⭐ Thanks for visiting my profile! Feel free to explore my repositories and projects.
+\</p>
